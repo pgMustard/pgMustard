@@ -26,6 +26,10 @@ Metrics are processed under our [data processing agreement](https://pgcustard.co
 
 We email weekly summaries and alerts to members of your organisation, invitations to the people your admins invite, and billing notices to admins, all through Mailchimp Transactional. These contain similar information to the app, such as object names and normalised query text. An invitation includes the email address of the admin who sent it. We don’t track whether emails are opened or links clicked.
 
+### AI assistants
+
+If an admin enables MCP access (it’s off by default), team members can connect AI assistants of their choice. When an assistant asks, we send it information about your databases. This is similar to what’s in the app, such as current issues, object names, and your team’s notes. Then the assistant provider’s terms apply.
+
 ### Payments
 
 We use Stripe to take payments. When you subscribe, they collect your card details, billing address, and your VAT number if you give one. We pass them your organisation’s name and your email address, and we never see your card number.
@@ -46,7 +50,7 @@ If you run pgCustard yourself, your metrics stay in your own database and are ne
 
 ### Your rights
 
-We use this information to provide pgCustard and keep it secure. Most of the services named here process it in other countries, all with appropriate safeguards in place. We don’t sell your information or share it beyond these services, except as required by law.
+We use this information to provide pgCustard and keep it secure. Most of the services named here process it in other countries, all with appropriate safeguards in place. We don’t sell your information, or share it beyond what’s described here, except as required by law.
 
 If you’re unhappy with how we handle your information, please tell us, and we’ll do our best to put it right. You can also contact your local data protection authority.
 
